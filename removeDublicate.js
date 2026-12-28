@@ -29,3 +29,10 @@ const resultArr = arr.filter((each, index) => {
     return arr.indexOf(each) === index;
 });
 console.log(resultArr, 'new Arr');
+
+
+// Find all duplicate elements in an array
+const duplicateElements = arr.filter((each, index) => {
+    return arr.indexOf(each) !== index;
+});
+console.log(duplicateElements, 'duplicate elements');
