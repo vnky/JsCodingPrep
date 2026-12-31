@@ -53,14 +53,14 @@ const obj1 = {
     arr: ['a', 'b']
 };
 const obj2 = {
-    abc: 'abcd',
+    abcxx: 'abcd',
     xyz: {
         test: 'testing'
     },
     arr: ['a', 'b']
 };
 
-//compareObjects(obj1, obj2)
+console.log(compareObjects(obj1, obj2));
 // console.log(compareObjects(
 //     { a: 1, b: { c: 2 } },
 //     { a: 1, b: { c: 3 } }
@@ -76,7 +76,7 @@ const obj2 = {
 //     { b: 2, a: 1 }
 // )); 
 
-console.log(compareObjects(
-    { a: null },
-    { a: {} }
-));
+// console.log(compareObjects(
+//     { a: null },
+//     { a: {} }
+// ));
